@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#08090b">
+  <meta name="color-scheme" content="dark">
+  <meta name="description" content="Partagez des fichiers directement entre appareils avec WebRTC. Aucun stockage interm?diaire des fichiers.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="ZipDrop ? transfert P2P priv?">
+  <meta property="og:description" content="Partage de fichiers direct et chiffr? entre appareils.">
+  <title>ZipDrop ? transfert P2P priv?</title>
+  <link rel="stylesheet" href="/app.css?v=2">
+  <link rel="stylesheet" href="/arcade.css?v=2">
+  <script src="/arcade.js?v=2" defer></script>
+  <script type="module" src="/app.js?v=4"></script>
+</head>
+<body>
+  <div class="ambient" aria-hidden="true"></div>
+  <header class="topbar">
+    <a class="brand" href="/" aria-label="ZipDrop accueil"><span class="brand-mark">Z</span><span>ZIPDROP</span></a>
+    <div class="secure-pill"><span class="live-dot"></span> P2P chiffr?</div>
+  </header>
+  <main id="app" class="shell" aria-live="polite"></main>
+  <footer class="footer"><span>DTLS ? WebRTC ? Aucun fichier stock? sur le serveur</span><span id="connection-note">Connexion priv?e</span></footer>
+</body>
+</html>

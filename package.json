@@ -1,0 +1,14 @@
+{
+  "name": "zipdrop-p2p",
+  "version": "1.0.0",
+  "private": false,
+  "description": "Private peer-to-peer file sharing over WebRTC",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "author": "NawDev"
+}

@@ -1,0 +1,19 @@
+﻿# Local files and secrets
+.runtime/
+.codegraph/
+node_modules/
+.env
+.env.*
+!.env.example
+*.log
+*.tmp
+*.bak
+*.backup
+*.monpc-backup
+.DS_Store
+Thumbs.db
+# Cloudflare credentials and named-tunnel configuration
+.cloudflared/
+cert.pem
+*.pem
+*.key
