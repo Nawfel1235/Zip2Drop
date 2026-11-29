@@ -47,7 +47,7 @@ class SenderApp {
     <section class="card transfer-card"><div class="file-head"><div class="file-icon">ZIP</div><div class="file-info"><div class="file-name">${esc(this.file.name)}</div><div class="file-meta">${bytes(this.file.size)} · ${esc(this.file.type||"fichier binaire")}</div></div><button class="btn btn-secondary" id="change">Changer</button></div>
     <div class="section"><div class="label"><span>Lien privé</span><span class="tag">clé incluse après #</span></div><div class="share-box"><div class="share-link" title="${esc(this.link)}">${esc(this.link)}</div><button class="btn btn-primary" id="copy">Copier le lien</button></div></div>
     <div class="section"><div class="label"><span>Connexions</span><span id="peer-count">0 appareil</span></div><div id="peers" class="peer-list"><div class="empty">En attente d’un destinataire…</div></div></div></section>`;
-    document.querySelector("#copy").onclick=async()=>{await copyText(this.link);const b=document.querySelector("#copy");b.textContent="Copié ✓";setTimeout(()=>b.textContent="Copier le lien",1400)};
+    document.querySelector("#copy").onclick=async()=>{await copyText(this.link);const b=document.querySelector("#copy");b.textContent="Copié";setTimeout(()=>b.textContent="Copier le lien",1400)};
     document.querySelector("#change").onclick=()=>{this.stop();location.href="/"};
   }
   async poll(){
