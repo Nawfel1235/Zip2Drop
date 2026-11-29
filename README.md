@@ -6,7 +6,7 @@
 
 Transfer files directly between browsers with WebRTC. The lightweight Node.js server handles signaling; file contents are not uploaded to it.
 
-[Features](#features) ? [Quick start](#quick-start-on-windows) ? [Privacy](#privacy-and-network-behaviour) ? [Security](SECURITY.md) ? [License](LICENSE)
+[Features](#features) | [Quick start](#quick-start-on-windows) | [Privacy](#privacy-and-network-behaviour) | [Security](SECURITY.md) | [License](LICENSE)
 
 ![Node.js 18+](https://img.shields.io/badge/Node.js-18%2B-339933)
 ![WebRTC](https://img.shields.io/badge/Transport-WebRTC-5B6CFF)
